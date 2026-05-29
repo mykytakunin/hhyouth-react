@@ -1,0 +1,158 @@
+{
+  "site": {
+    "brand": "HHYOUTH",
+    "location": "Гамбург, DE"
+  },
+  "nav": [
+    {
+      "label": "События",
+      "href": "#события"
+    },
+    {
+      "label": "Бестиарий",
+      "href": "#бестиарий"
+    },
+    {
+      "label": "Мерч",
+      "href": "#мерч"
+    },
+    {
+      "label": "Форум",
+      "href": "#форум"
+    },
+    {
+      "label": "Предложи",
+      "href": "#предложи"
+    }
+  ],
+  "hero": {
+    "eyebrow": "городская сцена / без фильтров",
+    "title": [
+      "Подростковая",
+      "жизнь",
+      "в Гамбурге"
+    ],
+    "text": "Музыка, тусовки, люди, улицы. Всё, чем живёт наш город. Без фильтров.",
+    "ctaLabel": "Смотреть, что происходит",
+    "ctaHref": "#события",
+    "image": "/uploads/1780019675017-img_1792.jpg",
+    "imageAlt": "Атмосферный кадр подростковой жизни в Гамбурге",
+    "script": "for the kids\nby the kids",
+    "rail": [
+      "400",
+      "Kodak Portra 400",
+      "043",
+      "Korn 400"
+    ]
+  },
+  "events": {
+    "title": "Движ",
+    "image": "/images/crops/events-stage.jpeg",
+    "imageAlt": "Концертная сцена",
+    "allLabel": "Все события",
+    "allHref": "#",
+    "items": [
+      {
+        "date": "24.05",
+        "title": "Hafenklang Fest",
+        "type": "концерт",
+        "place": "Hafenklang",
+        "note": "гитары, шум и люди, которые пришли не просто стоять у стены"
+      },
+      {
+        "date": "31.05",
+        "title": "DIY Showcase",
+        "type": "сцена",
+        "place": "Schanze",
+        "note": "локальные группы, зины и странные знакомства возле входа"
+      },
+      {
+        "date": "07.06",
+        "title": "St. Pauli Nights",
+        "type": "ночь",
+        "place": "St. Pauli",
+        "note": "маршрут по местам, где город выглядит честнее обычного"
+      },
+      {
+        "date": "15.06",
+        "title": "Underground Rave",
+        "type": "тусовка",
+        "place": "Feldstraße",
+        "note": "бас, подвал и свет, которому явно не платят за стабильность"
+      }
+    ]
+  },
+  "bestiary": {
+    "title": "Легенды",
+    "intro": "Люди, которые делают город ближе, страннее и живее.",
+    "allLabel": "Все персонажи",
+    "allHref": "#",
+    "people": [
+      {
+        "name": "Давид",
+        "role": "нарик из Грузии",
+        "district": "St. Pauli",
+        "fact": "собирает сеты из треков, которые звучат как мокрый асфальт",
+        "image": "/uploads/1780020256242-img_1845.jpg"
+      },
+      {
+        "name": "Руслан",
+        "role": "музыкант",
+        "district": "Altona",
+        "fact": "пишет песни так, будто город гудит внутри гитары",
+        "image": "/uploads/1780020286864-img_1844.jpg"
+      }
+    ]
+  },
+  "merch": {
+    "title": "Мерч",
+    "text": "Мерч от нас и локальных артистов. Вещи с историей, а не просто с принтами.",
+    "ctaLabel": "Перейти в магазин",
+    "ctaHref": "#",
+    "items": [
+      {
+        "src": "/images/crops/merch-hoodie.jpeg",
+        "alt": "Черный худи HHYOUTH"
+      },
+      {
+        "src": "/images/crops/merch-tee.jpeg",
+        "alt": "Футболка Hamburg"
+      },
+      {
+        "src": "/images/crops/merch-cap.jpeg",
+        "alt": "Кепка HHYOUTH Hamburg"
+      }
+    ]
+  },
+  "submit": {
+    "title": "Предложка",
+    "text": "Есть инфа о событии? Хочешь коллаборацию? Пиши нам. Мы читаем всё, потому что кто-то же должен.",
+    "ctaLabel": "Отправить сообщение",
+    "ctaHref": "mailto:hello@hhyouth.local",
+    "image": "/images/crops/train-submit.jpeg"
+  },
+  "footer": {
+    "brand": "HHYOUTH",
+    "note": "Hamburg culture media\nest. 2024",
+    "socials": [
+      {
+        "label": "Telegram",
+        "href": "#"
+      },
+      {
+        "label": "Instagram",
+        "href": "#"
+      },
+      {
+        "label": "SoundCloud",
+        "href": "#"
+      },
+      {
+        "label": "Spotify",
+        "href": "#"
+      }
+    ],
+    "legal": "© HHYOUTH Media",
+    "locale": "RU / DE"
+  }
+}
